@@ -1,4 +1,4 @@
-# Digital Signal Processing project :  Autotune Vincent 
+# Digital Signal Processing project :  Autotune Synthesis
 
 
 This is the GIT folder for the Digital Signal Processing project. We will perform some voice coding operation such as Autotune 🎙
